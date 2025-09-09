@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import profileImage from '../public/Zakaria.jpg';
 
 const Resume = () => {
   const [activeTab, setActiveTab] = useState('about');
@@ -74,7 +75,7 @@ const Resume = () => {
             <div className={`rounded-lg border p-6 mb-6 transition-colors duration-300 ${darkMode ? 'bg-gray-900 border-green-800' : 'bg-white border-gray-200'}`}>
               <div className="text-center mb-4">
                 <div className={`rounded-full mx-auto mb-4 w-32 h-32 flex items-center justify-center overflow-hidden border-2 ${darkMode ? 'bg-gray-800 border-green-600' : 'bg-gray-100 border-gray-400'}`}>
-                  <img src="../public/Zakaria.jpg" alt="Profile" className="w-full h-full object-cover" />
+                  <img src={profileImage} alt="Profile" className="w-full h-full object-cover" />
                 </div>
                 <h2 className={`text-xl font-semibold ${darkMode ? 'text-white' : 'text-gray-900'}`}>Muhammad Zakaria</h2>
                 <p className={darkMode ? 'text-green-300' : 'text-gray-600'}>Microwave Integration Engineer</p>
