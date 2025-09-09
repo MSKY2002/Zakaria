@@ -25,17 +25,17 @@ const Resume = () => {
     <div className={`min-h-screen transition-colors duration-300 ${darkMode ? 'bg-black text-green-400' : 'bg-gray-50 text-gray-800'}`}>
       {/* Header */}
       <header className={`shadow-sm border-b transition-colors duration-300 ${darkMode ? 'bg-gray-900 border-green-600' : 'bg-white border-gray-200'}`}>
-        <div className="container mx-auto px-4 py-6">
+        <div className="container mx-auto px-4 py-4">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div>
-              <h1 className={`text-3xl font-bold ${darkMode ? 'text-white' : 'text-gray-900'}`}>Muhammad Zakaria</h1>
+              <h1 className={`text-2xl sm:text-4xl font-bold ${darkMode ? 'text-white' : 'text-gray-900'}`}>Muhammad Zakaria</h1>
               <p className={darkMode ? 'text-green-300' : 'text-gray-600'}>Microwave Integration Engineer</p>
             </div>
             <div className="mt-4 md:mt-0 flex items-center gap-4">
               {/* Dark/Light Mode Toggle Button */}
               <button
                 onClick={toggleDarkMode}
-                className={`p-2 rounded-full transition-colors duration-300 ${darkMode ? 'bg-gray-700 hover:bg-gray-600' : 'bg-gray-200 hover:bg-gray-300'}`}
+                className={`p-2 rounded-full transition-colors duration-300 ${darkMode ? 'bg-gray-700 hover:bg-gray-600' : 'bg-gray-400 hover:bg-gray-300'}`}
                 aria-label="Toggle dark mode"
               >
                 {darkMode ? (
@@ -111,7 +111,7 @@ const Resume = () => {
                   <div className="mt-2 flex flex-wrap gap-2">
                     <a href="https://join.skype.com/invite/sAmVa7QXONrS" className={`px-3 py-1 rounded text-sm flex items-center transition-colors duration-300 ${darkMode ? 'bg-gray-800 hover:bg-gray-700' : 'bg-gray-100 hover:bg-gray-200'}`}>
                       <svg className="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M23.31 14.975c-.115-.545-.705-1.007-1.27-1.175-1.74-.545-3.635-.835-5.59-.835-1.955 0-3.85.29-5.59.835-.565.168-1.155.63-1.27 1.175-.115.545.07 1.115.485 1.515.41.4 1 .585 1.565.585.29 0 .565-.045.835-.115 1.355-.41 2.825-.645 4.355-.645s3 .235 4.355.645c.27.07.545.115.835.115.565 0 1.155-.185 1.565-.585.41-.4.6-.97.485-1.515zm-8.005-3.765c1.355 0 2.455-1.1 2.455-2.455s-1.1-2.455-2.455-2.455-2.455 1.1-2.455 2.455 1.1 2.455 2.455 2.455zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22.285c-5.675 0-10.285-4.61-10.285-10.285S6.325 1.715 12 1.715 22.285 6.325 22.285 12 17.675 22.285 12 22.285z" />
+                        <path d="M23.31 14.975c-.115-.545-.705-1.007-1.27-1.175-1.74-.545-3.635-.835-5.59-.835-1.955 0-3.85.29-5.59.835-.565.168-1.155.63-1.27 1.175-.115.545.07 1.115.485 1.515.41.400 1 .585 1.565.585.29 0 .565-.045.835-.115 1.355-.41 2.825-.645 4.355-.645s3 .235 4.355.645c.27.07.545.115.835.115.565 0 1.155-.185 1.565-.585.41-.4.6-.97.485-1.515zm-8.005-3.765c1.355 0 2.455-1.1 2.455-2.455s-1.1-2.455-2.455-2.455-2.455 1.1-2.455 2.455 1.1 2.455 2.455 2.455zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22.285c-5.675 0-10.285-4.61-10.285-10.285S6.325 1.715 12 1.715 22.285 6.325 22.285 12 17.675 22.285 12 22.285z" />
                       </svg>
                       Skype
                     </a>
@@ -142,8 +142,12 @@ const Resume = () => {
                     key={tab}
                     onClick={() => setActiveTab(tab)}
                     className={`px-4 py-2 rounded-md transition-colors duration-300 ${activeTab === tab
-                        ? darkMode ? 'bg-green-700 text-white' : 'bg-green-600 text-white'
-                        : darkMode ? 'bg-gray-800 text-green-400 hover:bg-gray-700' : 'bg-gray-100 text-white hover:text-gray-500'
+                        ? darkMode 
+                          ? 'bg-green-600 text-white border border-green-600' 
+                          : 'bg-green-600 text-white border border-gray-300'
+                        : darkMode 
+                          ? 'bg-transparent text-white border border-green-600 hover:bg-green-800' 
+                          : 'bg-transparent text-black border border-gray-300 hover:bg-gray-200'
                       }`}
                   >
                     {tab.charAt(0).toUpperCase() + tab.slice(1)}
@@ -290,7 +294,7 @@ const Resume = () => {
         </div>
       </main>
 
-      <footer className={`py-6 mt-12 border-t transition-colors duration-300 ${darkMode ? 'bg-gray-900 text-green-300 border-green-800' : 'bg-gray-100 text-gray-600 border-gray-300'}`}>
+      <footer className={`py-6 mt-2 border-t transition-colors duration-300 ${darkMode ? 'bg-gray-900 text-green-300 border-green-800' : 'bg-gray-100 text-gray-600 border-gray-300'}`}>
         <div className="container mx-auto px-4 text-center">
           <p>© {new Date().getFullYear()} Muhammad Zakaria. All rights reserved.</p>
         </div>
