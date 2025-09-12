@@ -56,7 +56,7 @@ const Resume = () => {
                   </svg>
                   LinkedIn
                 </a>
-                <a href="mailto:engineerzakaria563@gmail.com" className={`px-3 py-2 rounded flex items-center transition-colors duration-300 ${darkMode ? 'bg-gray-800 hover:bg-gray-700' : 'bg-gray-100 hover:bg-gray-200'}`}>
+                <a href="mailto:engmuhammadzakaria563@gmail.com" className={`px-3 py-2 rounded flex items-center transition-colors duration-300 ${darkMode ? 'bg-gray-800 hover:bg-gray-700' : 'bg-gray-100 hover:bg-gray-200'}`}>
                   <svg className="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                   </svg>
