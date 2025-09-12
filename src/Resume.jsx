@@ -7,9 +7,9 @@ const Resume = () => {
 
   // Initialize dark mode based on system preference or saved preference
   useEffect(() => {
-    const isDarkMode = localStorage.getItem('darkMode') === 'true' || 
+    const isDarkMode = localStorage.getItem('darkMode') === 'true' ||
       (!('darkMode' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches);
-    
+
     setDarkMode(isDarkMode);
     document.documentElement.classList.toggle('dark', isDarkMode);
   }, []);
@@ -30,7 +30,7 @@ const Resume = () => {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div>
               <h1 className={`text-2xl sm:text-4xl font-bold ${darkMode ? 'text-white' : 'text-gray-900'}`}>Muhammad Zakaria</h1>
-              <p className={darkMode ? 'text-green-300' : 'text-gray-600'}>Microwave Integration Engineer</p>
+              <p className={darkMode ? 'text-green-300' : 'text-gray-600'}>Microwave Planning / Integration Engineer</p>
             </div>
             <div className="mt-4 md:mt-0 flex items-center gap-4">
               {/* Dark/Light Mode Toggle Button */}
@@ -78,7 +78,7 @@ const Resume = () => {
                   <img src={profileImage} alt="Profile" className="w-full h-full object-cover" />
                 </div>
                 <h2 className={`text-xl font-semibold ${darkMode ? 'text-white' : 'text-gray-900'}`}>Muhammad Zakaria</h2>
-                <p className={darkMode ? 'text-green-300' : 'text-gray-600'}>Microwave Integration Engineer</p>
+                <p className={darkMode ? 'text-green-300' : 'text-gray-600'}>Microwave Planning / Integration  Engineer</p>
               </div>
 
               <div className="space-y-4">
@@ -95,14 +95,14 @@ const Resume = () => {
                       <svg className="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
                       </svg>
-                      <span>engineerzakaria563@gmail.com</span>
+                      <span>engmuhammadzakaria563@gmail.com</span>
                     </li>
                     <li className="flex items-center">
                       <svg className="w-5 h-5 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
                       </svg>
-                      <span>Chappagram, 21040 Battagram (Pakistan)</span>
+                      <span>Chappargram, 21040 Battagram (Pakistan)</span>
                     </li>
                   </ul>
                 </div>
@@ -110,21 +110,38 @@ const Resume = () => {
                 <div>
                   <h3 className={`font-medium mb-2 ${darkMode ? 'text-white' : 'text-gray-900'}`}>Quick Links</h3>
                   <div className="mt-2 flex flex-wrap gap-2">
-                    <a href="https://join.skype.com/invite/sAmVa7QXONrS" className={`px-3 py-1 rounded text-sm flex items-center transition-colors duration-300 ${darkMode ? 'bg-gray-800 hover:bg-gray-700' : 'bg-gray-100 hover:bg-gray-200'}`}>
-                      <svg className="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M23.31 14.975c-.115-.545-.705-1.007-1.27-1.175-1.74-.545-3.635-.835-5.59-.835-1.955 0-3.85.29-5.59.835-.565.168-1.155.63-1.27 1.175-.115.545.07 1.115.485 1.515.41.400 1 .585 1.565.585.29 0 .565-.045.835-.115 1.355-.41 2.825-.645 4.355-.645s3 .235 4.355.645c.27.07.545.115.835.115.565 0 1.155-.185 1.565-.585.41-.4.6-.97.485-1.515zm-8.005-3.765c1.355 0 2.455-1.1 2.455-2.455s-1.1-2.455-2.455-2.455-2.455 1.1-2.455 2.455 1.1 2.455 2.455 2.455zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 22.285c-5.675 0-10.285-4.61-10.285-10.285S6.325 1.715 12 1.715 22.285 6.325 22.285 12 17.675 22.285 12 22.285z" />
+                    <a
+                      href="https://wa.me/923435504636"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`px-3 py-1 rounded text-sm flex items-center transition-colors duration-300 ${darkMode ? 'bg-gray-800 hover:bg-gray-700' : 'bg-gray-100 hover:bg-gray-200'}`}
+                    >
+                      <svg
+                        className="w-4 h-4 mr-1"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M20.52 3.48A11.93 11.93 0 0 0 12.04 0C5.4 0 .02 5.37.02 11.99c0 2.12.56 4.18 1.63 5.98L0 24l6.23-1.62a11.98 11.98 0 0 0 5.8 1.48h.01c6.63 0 12.01-5.37 12.01-11.99 0-3.2-1.25-6.21-3.53-8.39zM12.04 21.54c-1.85 0-3.65-.5-5.22-1.44l-.37-.22-3.69.96.99-3.6-.24-.37a9.6 9.6 0 0 1-1.5-5.17c0-5.32 4.33-9.65 9.65-9.65 2.58 0 5 1 6.83 2.82a9.58 9.58 0 0 1 2.82 6.83c0 5.32-4.33 9.64-9.65 9.64zm5.3-7.2c-.29-.15-1.71-.84-1.98-.94-.27-.1-.46-.15-.66.15s-.76.94-.94 1.13c-.17.2-.35.22-.64.07-.29-.15-1.22-.45-2.33-1.45-.86-.77-1.44-1.73-1.61-2.02-.17-.29-.02-.45.13-.6.13-.13.29-.35.44-.52.15-.17.2-.29.3-.49.1-.2.05-.37-.02-.52-.07-.15-.66-1.59-.91-2.18-.24-.58-.49-.5-.66-.51h-.56c-.2 0-.52.07-.79.37-.27.29-1.04 1.01-1.04 2.48 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.21 5.08 4.5.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.71-.7 1.95-1.38.24-.68.24-1.26.17-1.38-.07-.12-.26-.2-.54-.35z" />
                       </svg>
-                      Skype
+                      WhatsApp
                     </a>
-                    <a href="https://www.linkedin.com/in/engr-m-zakaria" className={`px-3 py-1 rounded text-sm flex items-center transition-colors duration-300 ${darkMode ? 'bg-gray-800 hover:bg-gray-700' : 'bg-gray-100 hover:bg-gray-200'}`}>
-                      <svg className="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+
+                    <a
+                      href="https://www.linkedin.com/in/engr-m-zakaria"
+                      className={`px-3 py-1 rounded text-sm flex items-center transition-colors duration-300 ${darkMode ? 'bg-gray-800 hover:bg-gray-700' : 'bg-gray-100 hover:bg-gray-200'}`}>
+                      <svg
+                        className="w-4 h-4 mr-1"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
                         <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.920-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
                       </svg>
                       LinkedIn
                     </a>
                   </div>
                 </div>
-
                 <div>
                   <h3 className={`font-medium mb-2 ${darkMode ? 'text-white' : 'text-gray-900'}`}>Nationality</h3>
                   <p className="mt-1">Pakistani</p>
@@ -143,12 +160,12 @@ const Resume = () => {
                     key={tab}
                     onClick={() => setActiveTab(tab)}
                     className={`px-4 py-2 rounded-md transition-colors duration-300 ${activeTab === tab
-                        ? darkMode 
-                          ? 'bg-green-600 text-white border border-green-600' 
-                          : 'bg-green-600 text-white border border-gray-300'
-                        : darkMode 
-                          ? 'bg-transparent text-white border border-green-600 hover:bg-green-800' 
-                          : 'bg-transparent text-black border border-gray-300 hover:bg-gray-200'
+                      ? darkMode
+                        ? 'bg-green-600 text-white border border-green-600'
+                        : 'bg-green-600 text-white border border-gray-300'
+                      : darkMode
+                        ? 'bg-transparent text-white border border-green-600 hover:bg-green-800'
+                        : 'bg-transparent text-black border border-gray-300 hover:bg-gray-200'
                       }`}
                   >
                     {tab.charAt(0).toUpperCase() + tab.slice(1)}
@@ -163,7 +180,9 @@ const Resume = () => {
                 <div className="w-full">
                   <h2 className={`text-2xl font-bold mb-4 ${darkMode ? 'text-white' : 'text-gray-900'}`}>About Myself</h2>
                   <p className={darkMode ? 'text-green-300' : 'text-gray-700'}>
-                    A dedicated professional microwave engineer at Huawei Islamabad. Having 1+ year of experience in designing and integration of microwave system. I am holding bachelor's degree in electrical engineering from UET Peshawar.
+                    I am a Microwave Planning and Integration Engineer at Huawei, specializing in the design, rollout, and optimization of advanced microwave transmission networks. At Huawei, he contributes to large-scale projects that deliver reliable, high-capacity connectivity for operators and enterprises, ensuring seamless communication across diverse environments.
+
+                    His expertise spans link planning, frequency management, path analysis, network integration, and performance optimization, with hands-on experience in deploying and troubleshooting microwave systems. By combining strong technical knowledge with practical field implementation, Muhammad plays a key role in enabling resilient, future-ready communication infrastructures.
                   </p>
                 </div>
               )}
